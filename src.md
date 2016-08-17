@@ -23,9 +23,6 @@ though in large part that's because we don't have the hardware here.
 
 You can fine more details about these bits in their respective pages
 
-41N33.296 71W20.236 
-
-
 controls/ contains the code to get our robot from A to B in a stable/consistent way, there's lot's of heavy math here which 
 I don't understand too well
 
