@@ -5,8 +5,8 @@ This guide does not cover the installation of Linux, but it is assumed that you 
 
 [Setting up Git & Getting the Code!](https://ironworks.serveftp.com/haphaestus09/qubo/wikis/Setting-up-Git)
 
-[Building qubo From Source](https://ironworks.serveftp.com/hephaestus09/qubo/wikis/Building-qubo)
-
+[Building qubo From Source](https://ironworks.serveftp.com/haphaestus09/qubo/wikis/Building-qubo)
+                                                              
 [ROS](#)
 
 [Directory Structure](#)
