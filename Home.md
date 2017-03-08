@@ -1,6 +1,6 @@
 Welcome to the qubo wiki!
 
-# Getting ready to build the project
+# Robotics at Maryland QUBO project
 This guide does not cover the installation of Linux, but it is assumed that you are using Ubuntu 16.04
 
 [New Members](New Members)
