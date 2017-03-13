@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 Welcome to the qubo wiki!
 
 # Robotics at Maryland QUBO project
