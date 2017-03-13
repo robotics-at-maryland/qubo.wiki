@@ -1,5 +1,5 @@
 
-Welcome to the qubo wiki!
+[Welcome](Welcome) to the qubo wiki!
 
 # Robotics at Maryland QUBO project
 This guide does not cover the installation of Linux, but it is assumed that you are using Ubuntu 16.04
