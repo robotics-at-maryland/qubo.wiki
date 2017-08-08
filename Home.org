@@ -1,5 +1,5 @@
 * Robotics @ Maryland Wiki
-[[./images/ramlogo.png]]
+[[images/ramlogo.png]]
 ** Overview
 ** Getting Started
    Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
