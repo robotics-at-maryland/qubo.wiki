@@ -1,12 +1,13 @@
-* Robotics @ Maryland Wiki
 [[images/ramlogo.png]]
-** Overview
-** Getting Started
+* Robotics @ Maryland Wiki
+  #+TOC: headlines 2
    Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
 
    If you're interested in the electrical team, you should click [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
 
    If you're interested in the mechanical team, you should click [[][here].
+** Overview
+** Getting Started
 
 ** Build System
 ** ROS
