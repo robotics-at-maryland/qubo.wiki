@@ -1,12 +1,14 @@
 [[images/ramlogo.png]]
 * Robotics @ Maryland Wiki
-  #+TOC: headlines 2
-   Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
+Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
 
-   If you're interested in the electrical team, you should click [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
+If you're interested in the electrical team, you should click [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
 
-   If you're interested in the mechanical team, you should click [[][here].
+If you're interested in the mechanical team, you should click [[][here].
 ** Overview
+Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html][Jetson TX1]], running Ubuntu 16.04.  We use [[http://www.ros.org/][ROS]] and program primarily in Python and C++.  For our embedded system, we're currently using a [[https://www.pjrc.com/teensy/index.html][Teensy 3.1]] Arduino-compatible board, but we've already done extensive development for and might use a [[http://www.ti.com/tool/ek-tm4c123gxl][TI Tiva C]] running [[http://www.freertos.org/][FreeRTOS]].
+
+If you didn't understand most of that, don't worry.  Most of our members didn't understand most of that before they joined, either.
 ** Getting Started
 
 ** Build System

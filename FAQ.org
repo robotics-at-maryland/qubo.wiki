@@ -1,0 +1,3 @@
+* Frequently Asked Questions:
+- Why can't my system find ~catkin_make~?
+  Make sure ROS is installed, and you've sourced ~/opt/ros/${VERSION}/setup.bash where ${VERSION} is the version of ROS you're using (We're currently using kinetic)
