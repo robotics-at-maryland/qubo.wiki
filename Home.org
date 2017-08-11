@@ -10,7 +10,12 @@ Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-ki
 
 If you didn't understand most of that, don't worry.  Most of our members didn't understand most of that before they joined, either.
 ** Getting Started
+If you're interested in working on our software system, you'll first need an install of Ubuntu 16.04.  There are a couple of ways you can do this.  We usually recommend you either:
+- install a virtual machine,like VMWare from [[https://terpware.umd.edu/][TERPware]], or [[https://www.virtualbox.org/][VirtualBox]]. Most of our members have found that VMWare runs a bit better, but a few have found that VMWare causes their computer to blue screen on install.
+- Run Ubuntu natively, replacing or installing it alongside your current operating system.  Running it natively will give you a much smoother experience, but you might run into trouble if you screw something up or we make a decision that requires a lot of backend changes.
+Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
 
+Once you've installed Ubuntu and set up an account, you'll need to clone our repository and run the install script in
 ** Build System
 ** ROS
 ** Embedded
