@@ -15,7 +15,7 @@ If you're interested in working on our software system, you'll first need an ins
 - Run Ubuntu natively, replacing or installing it alongside your current operating system.  Running it natively will give you a much smoother experience, but you might run into trouble if you screw something up or we make a decision that requires a lot of backend changes.
 Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
 
-Once you've installed Ubuntu and set up an account, you'll need to clone our repository.  If you're new to git, you might want to go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you've cloned the repository, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This may take a while.
+Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, you might want to go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should follow the steps [[Setting-up-Git][here]] to set up our git.  After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This may take a while.
 ** Build System
 ** ROS
 ** Embedded
