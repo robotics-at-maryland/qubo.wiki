@@ -28,7 +28,7 @@ Once you've gotten our software to compile, you can start looking through our co
 - [[https://www.alliedvision.com/en/products/software.html][Vimba Camera libraries]]
 - [[http://wiki.ros.org/rospy][rospy]]
 
-If you're interested in working on the high level software of the robot, we recommend everyone create a basic [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29][ROS publisher and subscriber]], and then submit the code to us as a pull request.  Its a great way to learn the basics of the high level system.
+If you're interested in working on the high level software of the robot, we recommend everyone create a basic [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29][ROS publisher and subscriber]], and then submit the code to us as a [[https://help.github.com/articles/about-pull-requests/][pull request]].  Its a great way to learn the basics of the high level system.
 
 ** Build System
 We use [[http://wiki.ros.org/catkin][ROS catkin]] to build our software.  If you have everything configured/sourced correctly, you should only need to run:
