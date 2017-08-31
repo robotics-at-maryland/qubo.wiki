@@ -19,13 +19,24 @@ Once you've installed Ubuntu and set up an account, you'll need to configure our
 #+BEGIN_SRC bash
 $ sudo bash ./scripts/install_dependencies.bash
 #+END_SRC
+Once you've run the install script, you should execute ~catkin_make~ in the root folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.
+
+Once you've gotten our software to compile, you can start looking through our code and begin to familiarize yourself with some of the libraries we use.  Things you may be interested in looking into might be:
+- [[http://www.cplusplus.com/doc/tutorial/][C++]]
+- [[http://opencv.org/][OpenCV]]
+- [[http://wiki.ros.org/ROS/Tutorials][ROS tutorials]]
+- [[https://www.alliedvision.com/en/products/software.html][Vimba Camera libraries]]
+- [[http://wiki.ros.org/rospy][rospy]]
+
+If you're interested in working on the high level software of the robot, we recommend everyone create a basic [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29][ROS publisher and subscriber]], and then submit the code to us as a pull request.  Its a great way to learn the basics of the high level system.
 
 ** Build System
 We use [[http://wiki.ros.org/catkin][ROS catkin]] to build our software.  If you have everything configured/sourced correctly, you should only need to run:
 #+BEGIN_SRC bash
 $ catkin_make
 #+END_SRC
-in the top level of the repository to build it.  If something goes wrong, you may have forgotten to source a couple of files needed to get everything to compile correctly.
+in the top level of the repository to build it.  If something goes wrong, you may have forgotten to source a couple of files needed to get everything to compile correctly. Make sure your ~.bashrc~ has the variables/sources set up by the install script.
 
 ** ROS
+Our high level software uses the [[http://www.ros.org/][ROS]] framework
 ** Embedded
