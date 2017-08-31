@@ -1,25 +1,25 @@
 #+BEGIN_SRC bash
-sudo apt-get update
-sudo apt-get install git
-git config --global user.name "Your Name"
-git config --global user.email "youremail@domain.com"
+$ sudo apt-get update
+$ sudo apt-get install git
+$ git config --global user.name "Your Name"
+$ git config --global user.email "youremail@domain.com"
 #+END_SRC
 From here you will want to log into Github, and then navigate to
 [[https://github.com/robotics-at-maryland/qubo][qubo]], and click the fork button in the upper right of the screen. After the project has beenforked you should be looking at the code in your account. Now get the https link to clone the project locally, and enter the following in your terminal (the link below is specific to my branch).
 
 #+BEGIN_SRC bash
-git clone https://github.com/hephaestus9/qubo.git
-cd qubo
-git remote -v
+$ git clone https://github.com/hephaestus9/qubo.git
+$ cd qubo
+$ git remote -v
 
   origin https://github.com/hephaestus9/qubo.git (fetch)
   origin https://github.com/hephaestus9/qubo.git (push)
 #+END_SRC
 
 #+BEGIN_SRC bash
-git remote add upstream https://github.com/robotics-at-maryland/qubo.git
+$ git remote add upstream https://github.com/robotics-at-maryland/qubo.git
 
-git remote -v
+$ git remote -v
 #+END_SRC
 
 #+BEGIN_SRC
@@ -32,7 +32,7 @@ git remote -v
 Now, if the upstream code changes, and you need to update your fork,
 enter the following.
 #+BEGIN_SRC bash
-git fetch upstream
+$ git fetch upstream
 #+END_SRC
 You should see output similar to the following:
 
@@ -54,8 +54,8 @@ You should see output similar to the following:
 Now,
 
 #+BEGIN_SRC bash
-git checkout master
-git merge upstream/master
+$ git checkout master
+$ git merge upstream/master
 #+END_SRC
 and your output should be something along these lines:
 
@@ -85,11 +85,11 @@ If you would like to keep your code on github up to date with the local
 code:
 
 #+BEGIN_SRC
-git add .
+$ git add .
 
-git commit -m "Sync with upstream"
+$ git commit -m "Sync with upstream"
 
-git push origin master
+$ git push origin master
 #+END_SRC
 
 #+BEGIN_SRC
