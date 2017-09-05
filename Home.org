@@ -17,7 +17,7 @@ Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[htt
 
 Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, you might want to go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should follow the steps [[Setting-up-Git][here]] to set up our git.  After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This may take a while.
 #+BEGIN_SRC bash
-$ sudo bash ./scripts/install_dependencies.bash
+$ bash ./scripts/install_dependencies.bash
 #+END_SRC
 Once you've run the install script, you should execute ~catkin_make~ in the root folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.
 
