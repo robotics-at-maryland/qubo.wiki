@@ -45,4 +45,13 @@ The planning subsystem uses Python and [[http://wiki.ros.org/rospy][rospy]] to i
 The vehicle layer is our ROS interface between drivers and the rest of the system.  It receives values from various hardware and interprets/publishes them to ROS topics for the other subsystems.
 
 The controls subsystem takes the information from the vehicle layer, and uses it to figure out our heading/velocity/acceleration.  It also takes the desired movement/position form the planning subsystem, converts it to specific motor/thruster commands, and relays that information to the vehicle layer.
+
+Once you've written a ROS node, you'll need to specify its dependencies and how to build it in the ~CMakeLists.txt~ file that should exist a directory above your source file.  ROS uses the CMake build system to build nodes, and CMake uses this file to figure out what it should build.  If you're having issues with things not getting build or missing dependencies, this is where you should look first.
+
+** How Do I Run It?
+To start testing things you've written with ROS, or just to make sure everything you just built runs, you'll need to know how to correctly start our system.
+
+If you want to just manually run a few specific nodes, you should first call ~roscore~ to start an instance of the main ROS server on your machine.  After that, you can either background the ROS process or open a new terminal and run ~rosrun $package $node~, where ~$package~ is your package (like ~vl_qubo~, ~vision~, etc) and ~$node~ is an executable you've built (like ~qubo_ahrs_node~, ~vision_node~, etc).
+
+The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch][roslaunch]].  ~roslaunch~ takes a ~.launch~ XML file, and parses it to run multiple nodes with set parameters.  It will also start/kill ~roscore~ in the background, so you don't have to worry about running it first.  All of our current launch files exist in ~src/launch~, and can be used to launch various parts of the system, or the entire thing.
 ** Embedded
