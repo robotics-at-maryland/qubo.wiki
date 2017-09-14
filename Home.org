@@ -38,5 +38,11 @@ $ catkin_make
 in the top level of the repository to build it.  If something goes wrong, you may have forgotten to source a couple of files needed to get everything to compile correctly. Make sure your ~.bashrc~ has the variables/sources set up by the install script.
 
 ** ROS
-Our high level software uses the [[http://www.ros.org/][ROS]] framework
+Our high level software uses the [[http://www.ros.org/][ROS]] framework to pass messages and information between different components of the system.  The system is currently split into three parts: planning, vehicle layer, and controls.
+
+The planning subsystem uses Python and [[http://wiki.ros.org/rospy][rospy]] to interface with the vision/controls subsystem to determine where our robot is, and what it wants to do next.
+
+The vehicle layer is our ROS interface between drivers and the rest of the system.  It receives values from various hardware and interprets/publishes them to ROS topics for the other subsystems.
+
+The controls subsystem takes the information from the vehicle layer, and uses it to figure out our heading/velocity/acceleration.  It also takes the desired movement/position form the planning subsystem, converts it to specific motor/thruster commands, and relays that information to the vehicle layer.
 ** Embedded
