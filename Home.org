@@ -55,4 +55,10 @@ If you want to just manually run a few specific nodes, you should first call ~ro
 
 The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch][roslaunch]].  ~roslaunch~ takes a ~.launch~ XML file, and parses it to run multiple nodes with set parameters.  It will also start/kill ~roscore~ in the background, so you don't have to worry about running it first.  All of our current launch files exist in ~src/launch~, and can be used to launch various parts of the system, or the entire thing.
 ** Embedded
-   Most of the information on the Embedded system can be found in ~embedded/README.md~.  We use [[http://www.freertos.org/][FreeRTOS]] and the Tivaware libraries on the [[http://www.ti.com/tool/ek-tm4c123gxl][TM4C123GXL]].  To build the embedded system, you'll need to install the [[https://launchpad.net/gcc-arm-embedded][ARM Toolchain]] and to flash you'll need [[https://github.com/utzig/lm4tools][LM4Tools]].  Both of these can be installed by running ~scripts/embedded_installed_deps.bash~.  After you've installed everything, you should be able to build it by running ~make~ in the ~embedded~ directory, and flash it by running ~make flash~ in the same directory.
+The embedded system handles the safety, monitoring, and thruster control of the robot.
+*** Tiva TM4C123G
+The main computer and the embedded system communicate to each other over a UART interface using a protocol called Qubobus. The endpoints that implement this communication are called the QSCU(Qubo System Control Unit). Both endpoints use the same code to assemble and disassemble messages from a generic bytestream.
+
+We're currently using a [[http://www.ti.com/tool/ek-tm4c123gxl][TM4C123GXL]]. The system runs on [[http://www.freertos.org/][FreeRTOS]], which is an open source real time operating system. The toolchain used to compile the code is the [[https://launchpad.net/gcc-arm-embedded][GNU ARM Embedded Toolchain]]. To flash to the microcontroller you can use [[https://github.com/utzig/lm4tools][lm4tools]].
+
+To get started, run the ~scripts/embedded_install_deps.bash~ file to install all the dependencies required. Ubuntu 16.04 is recommended. We have a book about getting started with FreeRTOS, email software@ram.umd.edu if you want it. Read the ~embedded/README.md~ and ~embedded/guide.md~ for more information on the Tiva embedded software.
