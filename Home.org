@@ -4,7 +4,7 @@ Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduct
 
 If you're interested in the electrical team, you should click [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
 
-If you're interested in the mechanical team, you should click [[][here].
+If you're interested in the mechanical team, you should check out our website, [[ram.umd.edu][ram.umd.edu]], and come to one of our meetings with your laptop.
 ** Overview
 Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html][Jetson TX1]], running Ubuntu 16.04.  We use [[http://www.ros.org/][ROS]] and program primarily in Python and C++.  For our embedded system, we're currently using a [[https://www.pjrc.com/teensy/index.html][Teensy 3.1]] Arduino-compatible board, but we've already done extensive development for and might use a [[http://www.ti.com/tool/ek-tm4c123gxl][TI Tiva C]] running [[http://www.freertos.org/][FreeRTOS]].
 
@@ -55,3 +55,4 @@ If you want to just manually run a few specific nodes, you should first call ~ro
 
 The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch][roslaunch]].  ~roslaunch~ takes a ~.launch~ XML file, and parses it to run multiple nodes with set parameters.  It will also start/kill ~roscore~ in the background, so you don't have to worry about running it first.  All of our current launch files exist in ~src/launch~, and can be used to launch various parts of the system, or the entire thing.
 ** Embedded
+   Most of the information on the Embedded system can be found in ~embedded/README.md~.  We use [[http://www.freertos.org/][FreeRTOS]] and the Tivaware libraries on the [[http://www.ti.com/tool/ek-tm4c123gxl][TM4C123GXL]].  To build the embedded system, you'll need to install the [[https://launchpad.net/gcc-arm-embedded][ARM Toolchain]] and to flash you'll need [[https://github.com/utzig/lm4tools][LM4Tools]].  Both of these can be installed by running ~scripts/embedded_installed_deps.bash~.  After you've installed everything, you should be able to build it by running ~make~ in the ~embedded~ directory, and flash it by running ~make flash~ in the same directory.
