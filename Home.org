@@ -54,6 +54,14 @@ To start testing things you've written with ROS, or just to make sure everything
 If you want to just manually run a few specific nodes, you should first call ~roscore~ to start an instance of the main ROS server on your machine.  After that, you can either background the ROS process or open a new terminal and run ~rosrun $package $node~, where ~$package~ is your package (like ~vl_qubo~, ~vision~, etc) and ~$node~ is an executable you've built (like ~qubo_ahrs_node~, ~vision_node~, etc).
 
 The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch][roslaunch]].  ~roslaunch~ takes a ~.launch~ XML file, and parses it to run multiple nodes with set parameters.  It will also start/kill ~roscore~ in the background, so you don't have to worry about running it first.  All of our current launch files exist in ~src/launch~, and can be used to launch various parts of the system, or the entire thing.
+
+*** Troubleshooting
+Here are some common things to try to resolve problems.
++ Close your terminal and reopen it(or source your ~/.bashrc file again)  
++ Give your virtual machine more 
++ ~pip install catkin_pkg rospkg empy~  
++ Make sure the simulator builds in ~/catkin_ws(run catkin_make in it)  
+
 ** Embedded
 The embedded system handles the safety, monitoring, and thruster control of the robot.
 *** Tiva TM4C123G
