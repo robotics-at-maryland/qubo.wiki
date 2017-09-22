@@ -59,7 +59,7 @@ The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch
 *** Troubleshooting
 Here are some common things to try to resolve problems.
 + Close your terminal and reopen it(or source your ~/.bashrc file again)  
-+ Give your virtual machine more 
++ Give your virtual machine more RAM
 + ~pip install catkin_pkg rospkg empy~  
 + Make sure the simulator builds in ~/catkin_ws(run catkin_make in it)  
 
