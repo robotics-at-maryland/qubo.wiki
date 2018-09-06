@@ -1,24 +1,36 @@
 [[images/ramlogo.png]]
 * Robotics @ Maryland Wiki
-Welcome to the Robotics @ Maryland Wiki.  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
+Welcome to the Robotics @ Maryland Wiki!  This wiki should serve as an introduction to most of the things you'll need to know if you want to learn and contribute to our software system.
 
-If you're interested in the electrical team, you should click [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
+If you're interested in the electrical team, you can find their repository [[https://github.com/robotics-at-maryland/qubo_electronics][here]].
 
-If you're interested in the mechanical team, you should check out our website, [[ram.umd.edu][ram.umd.edu]], and come to one of our meetings with your laptop.
+If you're interested in the mechanical team, you should check out our website, [[http://ram.umd.edu][ram.umd.edu]], and come to one of our meetings with your laptop.
 ** Overview
 Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html][Jetson TX1]], running Ubuntu 16.04.  We use [[http://www.ros.org/][ROS]] and program primarily in Python and C++.  For our embedded system, we're currently using a [[https://www.pjrc.com/teensy/index.html][Teensy 3.1]] Arduino-compatible board, but we've already done extensive development for and might use a [[http://www.ti.com/tool/ek-tm4c123gxl][TI Tiva C]] running [[http://www.freertos.org/][FreeRTOS]].
 
-If you didn't understand most of that, don't worry.  Most of our members didn't understand most of that before they joined, either.
+If you didn't understand most of that, don't worry.  Most of our members didn't understand most of that before they joined, either.  We'll teach you most of the things you need to know.
 ** Getting Started
 If you're interested in working on our software system, you'll first need an install of Ubuntu 16.04.  There are a couple of ways you can do this.  We usually recommend you either:
-- install a virtual machine,like VMWare from [[https://terpware.umd.edu/][TERPware]], or [[https://www.virtualbox.org/][VirtualBox]]. Most of our members have found that VMWare runs a bit better, but a few have found that VMware causes their computer to blue screen on install, or that the version on TERPware doesn't support the most recent Linux kernels as host.
+- Install a virtual machine, like VMWare (which you can get from [[https://terpware.umd.edu/][TERPware]]), or [[https://www.virtualbox.org/][VirtualBox]]. Most of our members have found that VMWare runs a bit better, but a few have found that VMware causes their computer to blue screen on install, or that the version on TERPware doesn't support the most recent Linux kernels as host.
 - Run Ubuntu natively, replacing or installing it alongside your current operating system.  Running it natively will give you a much smoother experience, but you might run into trouble if you screw something up or we make a decision that requires a lot of backend changes.
-Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
+For new members, we recommend installing and running everything in a virtual machine.  If things go wrong, they're much easier to fix, and they won't break anything else on your computer.  Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
 
-Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, you might want to go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run ~git clone https://github.com/robotics-at-maryland/qubo.git~.
-After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This may take a while(check Troubleshooting section below if you run into problems).
+*** Setting up your Virtual Machine
+If you've chosen to use a virtual machine, you'll need to install and configure your new Ubuntu install.  We've found that both VMWare and VirtualBox provide a moderately easy to use install interface, but if you're stuck, you can find the instructions for VMWare [[https://docs.vmware.com/en/VMware-Workstation-Pro/14.0/com.vmware.ws.using.doc/GUID-E2CF9CD5-5D2E-4506-BF26-E359450ECC93.html][here]], and VirtualBox [[https://linus.nci.nih.gov/bdge/installUbuntu.html][here]].
+*Important*
+- Make sure you give your virtual machine more than 2GB of RAM!  If you don't, some things won't compile correctly.
+- Give your virtual machine a significant amount of your CPU.  You'll be compiling things on it, so you'll want as much power as you can spare.
+
+Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, we strongly recommend you go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run:
 #+BEGIN_SRC bash
-$ bash ./scripts/install_dependencies.bash
+  $ git clone https://github.com/robotics-at-maryland/qubo.git
+#+END_SRC
+(To open a terminal in Ubuntu, you can hit the Windows/Command key and begin typing "terminal" until you see it)
+
+After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This script will download and install all the other software and libraries you'll need to compile our code.  This may take a while(check Troubleshooting section below if you run into problems).
+#+BEGIN_SRC bash
+  $ cd qubo
+  $ bash ./scripts/install_dependencies.bash
 #+END_SRC
 Once you've run the install script, you should execute ~catkin_make~ in the root folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.
 
@@ -58,10 +70,10 @@ The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch
 
 *** Troubleshooting
 Here are some common things to try to resolve problems.
-+ Close your terminal and reopen it(or source your ~/.bashrc file again)  
++ Close your terminal and reopen it(or source your ~/.bashrc file again)
 + Give your virtual machine more RAM
-+ ~pip install catkin_pkg rospkg empy~  
-+ Make sure the simulator builds in ~/catkin_ws(run catkin_make in it)  
++ ~pip install catkin_pkg rospkg empy~
++ Make sure the simulator builds in ~/catkin_ws(run catkin_make in it)
 
 ** Embedded
 The embedded system handles the safety, monitoring, and thruster control of the robot.
