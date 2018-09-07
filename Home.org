@@ -6,7 +6,7 @@ If you're interested in the electrical team, you can find their repository [[htt
 
 If you're interested in the mechanical team, you should check out our website, [[http://ram.umd.edu][ram.umd.edu]], and come to one of our meetings with your laptop.
 ** Overview
-Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html][Jetson TX1]], running Ubuntu 16.04.  We use [[http://www.ros.org/][ROS]] and program primarily in Python and C++.  For our embedded system, we're currently using a [[https://www.pjrc.com/teensy/index.html][Teensy 3.1]] Arduino-compatible board, but we've already done extensive development for and might use a [[http://www.ti.com/tool/ek-tm4c123gxl][TI Tiva C]] running [[http://www.freertos.org/][FreeRTOS]].
+Our robot is powered by a [[http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html][Jetson TX1]], running Ubuntu 16.04.  We use [[http://www.ros.org/][ROS]] and program primarily in Python and C++.  For our embedded system, we're currently [[http://www.ti.com/tool/ek-tm4c123gxl][TI Tiva C]] running [[http://www.freertos.org/][FreeRTOS]].
 
 If you didn't understand most of that, don't worry.  Most of our members didn't understand most of that before they joined, either.  We'll teach you most of the things you need to know.
 ** Getting Started
@@ -15,12 +15,13 @@ If you're interested in working on our software system, you'll first need an ins
 - Run Ubuntu natively, replacing or installing it alongside your current operating system.  Running it natively will give you a much smoother experience, but you might run into trouble if you screw something up or we make a decision that requires a lot of backend changes.
 For new members, we recommend installing and running everything in a virtual machine.  If things go wrong, they're much easier to fix, and they won't break anything else on your computer.  Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
 
-*** Setting up your Virtual Machine
-If you've chosen to use a virtual machine, you'll need to install and configure your new Ubuntu install.  We've found that both VMWare and VirtualBox provide a moderately easy to use install interface, but if you're stuck, you can find the instructions for VMWare [[https://docs.vmware.com/en/VMware-Workstation-Pro/14.0/com.vmware.ws.using.doc/GUID-E2CF9CD5-5D2E-4506-BF26-E359450ECC93.html][here]], and VirtualBox [[https://linus.nci.nih.gov/bdge/installUbuntu.html][here]].
+*** Setting Up Your Virtual Machine
+If you've chosen to use a virtual machine, you'll need to install and configure your new Ubuntu install.  We've found that both VMWare and VirtualBox provide a moderately easy to use install interface, but if you're stuck, you can find the instructions for VMWare [[https://docs.vmware.com/en/VMware-Workstation-Pro/14.0/com.vmware.ws.using.doc/GUID-E2CF9CD5-5D2E-4506-BF26-E359450ECC93.html][here]], and VirtualBox [[https://linus.nci.nih.gov/bdge/installUbuntu.html][here]].  If you've chosen VirtualBox, you'll also need to install the guest editions.  This is a little complicated but isn't necessary, it just adds some more resolution options to your virtual machine.  You can find the guide to install the guest additions [[https://www.virtualbox.org/manual/ch04.html#idm2100][here]].
 *Important*
 - Make sure you give your virtual machine more than 2GB of RAM!  If you don't, some things won't compile correctly.
 - Give your virtual machine a significant amount of your CPU.  You'll be compiling things on it, so you'll want as much power as you can spare.
 
+*** Setting Up Our Environment
 Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, we strongly recommend you go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run:
 #+BEGIN_SRC bash
   $ git clone https://github.com/robotics-at-maryland/qubo.git
