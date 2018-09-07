@@ -16,23 +16,26 @@ If you're interested in working on our software system, you'll first need an ins
 For new members, we recommend installing and running everything in a virtual machine.  If things go wrong, they're much easier to fix, and they won't break anything else on your computer.  Whichever you choose, you'll need an Ubuntu 16.04 image, which you can get [[http://releases.ubuntu.com/16.04/][here.]]  If you're new to Linux, make sure to get the 'desktop' image instead of 'server.'
 
 *** Setting up your Virtual Machine
-If you've chosen to use a virtual machine, you'll need to install and configure your new Ubuntu install.  We've found that both VMWare and VirtualBox provide a moderately easy to use install interface, but if you're stuck, you can find the instructions for VMWare [[https://docs.vmware.com/en/VMware-Workstation-Pro/14.0/com.vmware.ws.using.doc/GUID-E2CF9CD5-5D2E-4506-BF26-E359450ECC93.html][here]], and VirtualBox [[https://linus.nci.nih.gov/bdge/installUbuntu.html][here]].
-*Important*
+If you've chosen to use a virtual machine, you'll need to install and configure your new Ubuntu install.  We've found that both VMWare and VirtualBox provide a moderately easy to use install interface, but if you're stuck, you can find the instructions for VMWare [[https://docs.vmware.com/en/VMware-Workstation-Pro/14.0/com.vmware.ws.using.doc/GUID-E2CF9CD5-5D2E-4506-BF26-E359450ECC93.html][here]], and VirtualBox [[https://linus.nci.nih.gov/bdge/installUbuntu.html][here]].  For VirtualBox, you'll also need to install the VirtualBox guest additions
+*Important:*
 - Make sure you give your virtual machine more than 2GB of RAM!  If you don't, some things won't compile correctly.
 - Give your virtual machine a significant amount of your CPU.  You'll be compiling things on it, so you'll want as much power as you can spare.
 
-Once you've installed Ubuntu and set up an account, you'll need to configure our repository.  If you're new to git, we strongly recommend you go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run:
+Once you've installed Ubuntu and set it up, you'll need to configure our repository.  If you're new to git, we strongly recommend you go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run:
 #+BEGIN_SRC bash
   $ git clone https://github.com/robotics-at-maryland/qubo.git
 #+END_SRC
 (To open a terminal in Ubuntu, you can hit the Windows/Command key and begin typing "terminal" until you see it)
 
-After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This script will download and install all the other software and libraries you'll need to compile our code.  This may take a while(check Troubleshooting section below if you run into problems).
+After that, you'll need to run the install script ~install_dependencies.bash~ located in ~scripts~.  This script will download and install all the other software and libraries you'll need to compile our code.  This may take a while (check the [[Troubleshooting]] section below if you run into problems). To run the script, run the following in a terminal:
 #+BEGIN_SRC bash
   $ cd qubo
   $ bash ./scripts/install_dependencies.bash
 #+END_SRC
-Once you've run the install script, you should execute ~catkin_make~ in the root folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.
+Once you've run the install script, you should execute ~catkin_make~ in the root folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.  From the same terminal, run:
+#+BEGIN_SRC bash
+  $ catkin_make
+#+END_SRC
 
 Once you've gotten our software to compile, you can start looking through our code and begin to familiarize yourself with some of the libraries we use.  Things you may be interested in looking into might be:
 - [[http://www.cplusplus.com/doc/tutorial/][C++]]
@@ -41,14 +44,14 @@ Once you've gotten our software to compile, you can start looking through our co
 - [[https://www.alliedvision.com/en/products/software.html][Vimba Camera libraries]]
 - [[http://wiki.ros.org/rospy][rospy]]
 
-*If you're interested in working on the high level software of the robot, we recommend everyone create a basic [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29][ROS publisher and subscriber]], and then submit the code to us as a [[https://help.github.com/articles/about-pull-requests/][pull request]].  Its a great way to learn the basics of the high level system.*
+*If you're interested in working on the high level software of the robot, we recommend everyone create a basic [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29][ROS publisher and subscriber]], and then submit the code to us as a [[https://help.github.com/articles/about-pull-requests/][pull request]].  It's a great way to learn the basics of the high level system.*
 
 ** Build System
 We use [[http://wiki.ros.org/catkin][ROS catkin]] to build our software.  If you have everything configured/sourced correctly, you should only need to run:
 #+BEGIN_SRC bash
 $ catkin_make
 #+END_SRC
-in the top level of the repository to build it.  If something goes wrong, you may have forgotten to source a couple of files needed to get everything to compile correctly. Make sure your ~.bashrc~ has the variables/sources set up by the install script.
+in the top level of the repository to build it.  If something goes wrong, you may have forgotten to source a couple of files needed to get everything to compile correctly. Make sure your ~.bashrc~ has the variables/sources set up by the install script, it should contain:
 
 ** ROS
 Our high level software uses the [[http://www.ros.org/][ROS]] framework to pass messages and information between different components of the system.  The system is currently split into three parts: planning, vehicle layer, and controls.
@@ -68,12 +71,12 @@ If you want to just manually run a few specific nodes, you should first call ~ro
 
 The other, and probably easier option, is to use [[http://wiki.ros.org/roslaunch][roslaunch]].  ~roslaunch~ takes a ~.launch~ XML file, and parses it to run multiple nodes with set parameters.  It will also start/kill ~roscore~ in the background, so you don't have to worry about running it first.  All of our current launch files exist in ~src/launch~, and can be used to launch various parts of the system, or the entire thing.
 
-*** Troubleshooting
+** Troubleshooting
 Here are some common things to try to resolve problems.
-+ Close your terminal and reopen it(or source your ~/.bashrc file again)
++ Close your terminal and reopen it (or source your ~~/.bashrc~ file again)
 + Give your virtual machine more RAM
 + ~pip install catkin_pkg rospkg empy~
-+ Make sure the simulator builds in ~/catkin_ws(run catkin_make in it)
++ Make sure the simulator builds in ~ ~/catkin_ws~ (run ~catkin_make~ in it)
 
 ** Embedded
 The embedded system handles the safety, monitoring, and thruster control of the robot.
