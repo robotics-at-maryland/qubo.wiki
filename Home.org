@@ -117,7 +117,7 @@ Here are some common things to try to resolve problems.
 + Close your terminal and reopen it (or source your ~~/.bashrc~ file again)
 + Give your virtual machine more RAM
 + ~pip install catkin_pkg rospkg empy~
-+ Make sure the simulator builds in  ~~/catkin_ws~ (run ~catkin_make~ in it)
++ Make sure the simulator builds in  ~ ~/catkin_ws~ (run ~catkin_make~ in it)
 
 ** Embedded
 The embedded system handles the safety, monitoring, and thruster control of the robot.
