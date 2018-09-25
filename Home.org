@@ -34,6 +34,14 @@ After that, you'll need to run the install script ~install_dependencies.bash~ lo
   $ cd qubo
   $ bash ./scripts/install_dependencies.bash
 #+END_SRC
+
+Due to a bug in the current build script, you also need to run:
+#+BEGIN_SRC bash
+  $ source ~/.bashrc
+  $ cd ~/catkin_ws
+  $ catkin_make
+#+END_SRC
+
 Once you've run the install script, you should execute ~catkin_make~ in the main folder of the repository to compile and build our software.  If there are no errors, everything should be installed correctly.  From the same terminal, run:
 #+BEGIN_SRC bash
   $ catkin_make
@@ -116,7 +124,7 @@ Here are some common things to try to resolve problems.
 + Close your terminal and reopen it (or source your ~~/.bashrc~ file again)
 + Give your virtual machine more RAM
 + ~pip install catkin_pkg rospkg empy~
-+ Make sure the simulator builds in  ~ ~/catkin_ws~ (run ~catkin_make~ in it)
++ Make sure the simulator builds in  =~/catkin_ws= (run ~catkin_make~ in it)
 
 ** Embedded
 The embedded system handles the safety, monitoring, and thruster control of the robot.
