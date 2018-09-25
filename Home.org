@@ -42,9 +42,8 @@ Or from a fresh terminal:
 #+BEGIN_SRC bash
 $ cd qubo && catkin_make
 #+END_SRC
-(If you got an error here, try ~pip install catkin_pkg rospkg empy~ first)
 
-Once you've gotten our software ~pip install catkin_pkg rospkg empy~to compile, you can start looking through our code and begin to familiarize yourself with some of the libraries we use.  Things you may be interested in looking into might be:
+Once you've gotten our software to compile, you can start looking through our code and begin to familiarize yourself with some of the libraries we use.  Things you may be interested in looking into might be:
 - [[http://www.cplusplus.com/doc/tutorial/][C++]]
 - [[http://opencv.org/][OpenCV]]
 - [[http://wiki.ros.org/ROS/Tutorials][ROS tutorials]]
