@@ -25,6 +25,7 @@ If you've chosen to use a virtual machine, you'll need to install and configure 
 *** Setting Up Our Environment
 Once you've installed Ubuntu and set it up, you'll need to configure our repository.  If you're new to git, we strongly recommend you go through a tutorial, like [[https://git-scm.com/docs/user-manual.html][this one]], or [[https://try.github.io/][this one.]]  After you're comfortable with git, you should open a terminal and run:
 #+BEGIN_SRC bash
+  $ sudo apt install git
   $ git clone https://github.com/robotics-at-maryland/qubo.git
 #+END_SRC
 (To open a terminal in Ubuntu, you can hit the Windows/Command key and begin typing "terminal" until you see it)
