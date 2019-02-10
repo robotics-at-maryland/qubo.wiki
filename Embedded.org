@@ -38,7 +38,7 @@
       *Note:* Make sure you plug your Tiva in using the USB port on the top, not the side, as seen below.  You'll also need to make sure that the switch it in the debug position.  If it's correct, there should be a light lit on the Tiva.
       #+CAPTION: Make sure you're using this USB port on the Tiva
       #+NAME: fig:tiva
-      [[./tiva.png]]
+      [[images/tiva.png]]
 
       *Caution:* If you're using a VM, your Linux install may not be able to see the USB device.  Make sure your VM is configured to pass the Tiva USB device through to your Linux VM.  This is a VM software specific setting, but can usually be found somewhere in the USB/device settings in your VM software.
 
