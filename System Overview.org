@@ -3,11 +3,19 @@
 
 ** Definitions
    *AHRS* - "Altitude heading reference system" this sensor has an IMU (intertial measurement unit) and compass that it uses to give us our heading and acceleration.  It connects to the Jetson over USB.
+
    *SMACH* - A state machine written in Python that allows us to program complex robot behaviors
+
    *QSCU* - "Qubo System Control Unit" This is the ROS node that communicates with our embedded system.
+
    *Qubobus* - This is a byte-level protocol that we designed to aid in communication between the Tiva and the Jetson.  It has checksumming, automatic connecting, and is written in C.
+
    *TIQU* - "TIva Qubobus Unit" this is the Qubobus endpoint on the Tiva.  It runs as FreeRTOS task and handles all communication with the Jetson.
+
    *[[https://en.wikipedia.org/wiki/I%C2%B2C][I2C]]* - This is a 2-wire, master and slave protocol we use to communicate with smaller devices in the system.
+
    *ADC* - "Analog-to-digital converter" This chip converts analog readings to digital representations.
+
    *[[https://en.wikipedia.org/wiki/Pulse-width_modulation][PWM]]* - "Pulse-width modulation" This chip outputs PWM, and controls the ESCs.
+
    *ESC* - "Electronic Speed Controller" These are connected to the thrusters, and control the speed and direction of the thrusters.
