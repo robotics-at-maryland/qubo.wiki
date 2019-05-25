@@ -18,7 +18,7 @@ Each `struct Message_Header` has four fields: `uint16_t num_bytes`, `uint8_t mes
 `uint16_t sequence_number` is used for tracking message ordering.
 
 ### Message Footers
-Each `struct Message_Footer` has one field: `uint16_t checksum`, which is a checksum of all the previous bytes in the message, not including itself.
+Each `struct Message_Footer` has one field: `uint16_t checksum`, which is a crc16 checksum of all the previous bytes in the message, not including itself.
 
 ### payloads and payload sizes
 
