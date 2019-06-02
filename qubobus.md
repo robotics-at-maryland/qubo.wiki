@@ -11,7 +11,7 @@ Each `struct Message_Header` has four fields: `uint16_t num_bytes`, `uint8_t mes
 
 `uint16_t num_bytes` indicates the size of the message in bytes, including the whole header, footer, and payload.
 
-`uint8_t message_type` indicates the type out of eight message types. See **Message Types** or `qubo/qubobus/include/message.h` for more on message types.
+`uint8_t message_type` is one of eight message types. See **Message Types** or `qubo/qubobus/include/message.h` for more on message types.
 
 `uint8_t message_id` is one of the many message ids defined throughout the qubobus headers. See **Message IDs** or `qubo/qubobus/include` for more information. 
 
