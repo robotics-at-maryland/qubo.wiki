@@ -30,7 +30,7 @@ Once you've installed Ubuntu and set it up, you'll need to configure our reposit
 #+END_SRC
 (To open a terminal in Ubuntu, you can hit the Windows/Command key and begin typing "terminal" until you see it)
 
-The vimba camera drivers we use for our main camera are no longer online. Before you run our dependencies script you'll need to download the drivers [[https://drive.google.com/file/d/1XyTVIkPBSGR3F3g8lUYGwinHLSvaLyre/view]][[here.]] Once you `vimba.tgz`, run these commands:
+The vimba camera drivers we use for our main camera are no longer online. Before you run our dependencies script you'll need to download the drivers [[https://drive.google.com/file/d/1XyTVIkPBSGR3F3g8lUYGwinHLSvaLyre/view][here.]] Once you `vimba.tgz`, run these commands:
 #+BEGIN_SRC bash
  $ mkdir -p ~/src/vimba
  $ mv <where you downloaded>/vimba.tgz ~/src/vimba
