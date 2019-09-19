@@ -119,6 +119,11 @@ The controls subsystem takes the information from the vehicle layer, and uses it
 
 All of our code exists as independent [[http://wiki.ros.org/Nodes][ROS nodes]].  Each node usually has one task, like interaction with one sensor or identifying one kind of object.   When you create a new ROS node, you'll need to specify its dependencies and how to build it in the ~CMakeLists.txt~ file that should exist a directory above your source file.  [[http://wiki.ros.org/catkin/CMakeLists.txt][ROS uses the CMake build system]] to build nodes, and CMake uses the ~CMakeLists.txt~ file to figure out what it should build.  If you're having issues with things not getting build or missing dependencies, ~CMakeLists.txt~ is where you should look first.
 
+Some good ROS concepts to know are 
+* Publishers and Subscribers [[http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29][python]], [[http://wiki.ros.org/rospy_tutorials/Tutorials/WritingPublisherSubscriber][C++]]
+* Services and Clients [[http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29][python]], [[http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28c%2B%2B%29][C++]]
+
+
 ** How Do I Run It?
 To start testing things you've written with ROS, or just to make sure everything you just built runs, you'll need to know how to correctly start our system.
 
